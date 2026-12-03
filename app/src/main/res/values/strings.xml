@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Flowvia</string>
+    <string name="offline_title">Can\'t reach Flowvia</string>
+    <string name="offline_message">Check your internet connection, then try again.</string>
+    <string name="retry">Try again</string>
+</resources>

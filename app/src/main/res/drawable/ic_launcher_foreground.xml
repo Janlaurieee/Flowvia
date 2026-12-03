@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- white "F" mark inside the adaptive-icon safe zone -->
+    <path android:fillColor="#FFFFFF" android:pathData="M40,33h29v9H50v8h16v9H50v16H40z" />
+</vector>
