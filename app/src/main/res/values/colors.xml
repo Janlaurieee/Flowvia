@@ -1,0 +1,8 @@
+<resources>
+    <color name="flowvia_navy">#17253D</color>
+    <color name="flowvia_blue">#356AE6</color>
+    <color name="flowvia_bg">#F5F7FB</color>
+    <color name="flowvia_text">#1D2B42</color>
+    <color name="flowvia_muted">#7B879B</color>
+    <color name="ic_launcher_background">#356AE6</color>
+</resources>

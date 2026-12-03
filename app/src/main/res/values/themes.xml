@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Flowvia" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/flowvia_navy</item>
+        <item name="colorAccent">@color/flowvia_blue</item>
+        <item name="android:windowBackground">@color/flowvia_navy</item>
+        <item name="android:statusBarColor">@color/flowvia_navy</item>
+        <item name="android:navigationBarColor">@color/flowvia_navy</item>
+    </style>
+</resources>
