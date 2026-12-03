@@ -24,10 +24,10 @@ function json(body: unknown, status = 200) {
   return new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
 }
 
+const DEFAULT_TEMP_PASSWORD = "123456789";
+
 function tempPassword() {
-  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789";
-  const bytes = crypto.getRandomValues(new Uint8Array(10));
-  return "Fv-" + Array.from(bytes, (b) => chars[b % chars.length]).join("");
+  return DEFAULT_TEMP_PASSWORD;
 }
 
 Deno.serve(async (req) => {
